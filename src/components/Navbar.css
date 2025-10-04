@@ -1,0 +1,167 @@
+/* Hide the "CodeMe" title on smaller screens */
+@media (max-width: 1050px) {
+  .navbar h1 {
+    display: none;
+  }
+}
+
+/* Scrolled navbar style */
+.scrolled-navbar {
+  background: #e6eef8;
+  animation: scrollAnimation 20s ease infinite;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Animated background gradient effect */
+@keyframes scrollAnimation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Custom mobile slide-in menu */
+.mobile-menu {
+  position: fixed;
+  top: 50px; /* height of navbar */
+  right: 0;
+  width: 80%;
+  max-width: 300px;
+  height: 100vh;
+  background-color: #dde9f7;
+  box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
+  z-index: 1050;
+  transition: transform 0.3s ease-in-out;
+}
+
+.mobile-menu-header {
+  border-bottom: 1px solid #ddd;
+}
+
+.mobile-menu ul {
+  padding: 0;
+  margin: 0;
+}
+
+.mobile-menu ul li {
+  list-style: none;
+  margin-bottom: 1rem;
+  padding: 10px;
+  width: 100%;
+  height: 100%;
+  display: inline-block;
+  background: rgb(195, 207, 239);
+  border-radius: 10px;
+}
+
+.mobile-menu ul li a {
+  text-decoration: none;
+  font-size: 1.2rem;
+  /* color: #355c9a; */
+  transition: color 0.2s;
+  z-index: 20000;
+  display: inline-block;
+  width: 100%;
+  height: 100%;
+}
+
+.mobile-menu ul li:hover {
+  color: #ffffff;
+  background: #9dabde;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* Mobile close button */
+.btn-close {
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  background-color: #9fadde !important; /* Red */
+  padding: 0.5rem;
+  border-radius: 4px;
+}
+
+.navbar-toggler:focus,
+.navbar-toggler:active {
+  outline: none;
+  box-shadow: none;
+  border: none;
+}
+
+.mobile-menu ul li ul li:hover {
+  background: #cf8ea9;
+  color: black;
+}
+
+.mobile-menu ul li ul li a {
+  display: inline-block;
+  height: 100%;
+  width: 100%;
+  padding: 0px;
+  color: black;
+}
+
+.modal-header,
+.modal-body {
+  background-color: #8bb3f7;
+}
+.modal-header h5 {
+  font-size: 29px;
+  font-weight: 700;
+  /* text-shadow: 2px 0px 2px gray; */
+  color: rgb(19, 72, 114);
+}
+
+.modal-body form input {
+  border-radius: 5px;
+  padding: 10px;
+  background: #b0bdec;
+  /* box-shadow: -3px -3px 9px #aaa9a9a2, 3px 3px 7px rgba(147, 149, 151, 0.671); */
+  border: 1px solid rgb(136, 144, 216);
+  outline: none;
+  /* font-size: 18px; */
+}
+
+.modal-body form textarea {
+  border-radius: 5px;
+  padding: 10px;
+  background: #b0bdec;
+  /* box-shadow: -3px -3px 9px #aaa9a9a2, 3px 3px 7px rgba(147, 149, 151, 0.671); */
+  border: none;
+  outline: none;
+  /* font-size: 18px; */
+}
+
+.modal-body input::placeholder,
+.modal-body textarea::placeholder {
+  color: #2d2d2da6;
+  font-weight: 500;
+}
+
+.modal-body .btn {
+  background: #626fa0;
+  color: rgb(230, 230, 230);
+  font-weight: 500;
+}
+
+.modal-body .btn:hover {
+  background-color: #526095;
+  color: #ddd;
+}
+
+.modal-body .form-control {
+  border: none;
+  outline: none;
+}
+
+@media (max-width: 420px) {
+  .icons {
+    display: none;
+  }
+}
